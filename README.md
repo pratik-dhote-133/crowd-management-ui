@@ -1,3 +1,5 @@
+<!-- Trigger Vercel deployment -->
+
 - Crowd Management System – Frontend Application
 
 //Project Overview
