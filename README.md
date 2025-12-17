@@ -1,5 +1,3 @@
-<!-- Trigger Vercel deployment -->
-
 - Crowd Management System – Frontend Application
 
 //Project Overview
@@ -23,7 +21,7 @@ The application is designed to integrate with backend APIs while remaining robus
 
 1. npm run dev
 
-//The application will be available at:
+//The application will be available locally at:
 
 http://localhost:5173
 
@@ -130,6 +128,9 @@ This ensures:
 
 This behavior is intentional and documented, not hardcoded silently.
 
+> Note: Some analytics APIs are restricted in the evaluation environment.  
+> When unavailable, the application automatically switches to demo data to ensure uninterrupted user experience.
+
 // Application Routes
 
 1. / → Login
@@ -189,3 +190,11 @@ This application demonstrates:
 5. Readiness for real-time data
 
 Thank you for reviewing this submission.
+
+<!-- Trigger Vercel deployment -->
+
+## Live Demo
+
+The application is deployed on Vercel and can be accessed here:
+
+🔗 https://crowd-management-ui-react-58vluy1rn.vercel.app

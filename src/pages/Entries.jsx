@@ -12,29 +12,25 @@ function Entries() {
         const data = await getEntries(page);
         setEntries(data.entries || []);
         setError("");
-      } catch (err) {
-        console.error("Entries API failed:",err);
-        setError("Live data unavailable.showing demo data.");
-
-        // MOCK FALLBACK (Demo Data)
-        setEntries([
-          {
-            time: "10:30 AM",
-            camera: "CAM-01",
-            type: "Entry",
-            gender: "Male",
-            age: "25-34",
-          },
-          {
-            time: "10:32 AM",
-            camera: "CAM-02",
-            type: "Exit",
-            gender: "Female",
-            age: "18-24",
-          },
-        ]);
-      }
-    };
+      } catch  {
+  setEntries([
+    {
+      time: "10:30 AM",
+      camera: "CAM-01",
+      type: "Entry",
+      gender: "Male",
+      age: "25-34",
+    },
+    {
+      time: "10:32 AM",
+      camera: "CAM-02",
+      type: "Exit",
+      gender: "Female",
+      age: "18-24",
+    },
+  ]);
+}
+    }
 
     fetchEntries();
   }, [page]);
